@@ -1,0 +1,13 @@
+{
+  "ticket": "261",
+  "estado": "hecho",
+  "paso": "cierre",
+  "error": "",
+  "timestamp": "2026-12-01T11:51:07-06:00",
+  "heartbeat_at": "2026-12-01T11:50:59-06:00",
+  "lease_expires_at": "2026-12-01T12:05:59-06:00",
+  "pr": "https://github.com/robert-flo/HR-CLAVIS/pull/262",
+  "head": "6381ad9946e3ac58f7e83b05d19eb4b860db9ed7",
+  "merge_danger": "two-way / Low",
+  "merge_sha": "3e296a88cb80611503cfd6203573f40bf0f4655a"
+}

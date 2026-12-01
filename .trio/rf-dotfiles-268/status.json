@@ -1,0 +1,13 @@
+{
+  "ticket": "rf-dotfiles-268",
+  "estado": "hecho",
+  "paso": "cierre",
+  "error": "",
+  "timestamp": "2026-12-01T13:05:21-06:00",
+  "heartbeat_at": "2026-12-01T13:05:08-06:00",
+  "lease_expires_at": "2026-12-01T13:20:08-06:00",
+  "pr": "https://github.com/robert-flo/rf-dotfiles/pull/192",
+  "head": "74caa1bbfced4aa626e48d53dcf665b9256ba482",
+  "merge_sha": "9725a9af50a94331ab702b7ed595b7acd8b882a1",
+  "merge_danger": "two-way / Low"
+}

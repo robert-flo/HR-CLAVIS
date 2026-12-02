@@ -1,10 +1,10 @@
 {
   "ticket": "PJ-NIRI-rf-omarchy-workstation-282",
   "estado": "en-curso",
-  "paso": "plan",
+  "paso": "wk",
   "error": "",
-  "timestamp": "2026-12-01T23:49:37-06:00",
+  "timestamp": "2026-12-01T23:55:22-06:00",
   "session": "282-pj-niri-rf-omarchy-workstation-provision-de",
-  "heartbeat_at": "2026-12-01T23:49:37-06:00",
-  "lease_expires_at": "2026-12-02T00:04:37-06:00"
+  "heartbeat_at": "2026-12-01T23:55:22-06:00",
+  "lease_expires_at": "2026-12-02T00:10:22-06:00"
 }

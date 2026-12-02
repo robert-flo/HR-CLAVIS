@@ -1,18 +1,19 @@
 # HANDOFF — `robert-flo/HR-CLAVIS#282`
 
-- **Estado actual:** `en-curso` · paso `plan` -> `wk`
+- **Estado actual:** `en-curso` · paso `wk`
 - **Repo objetivo:** `robert-flo/PJ-NIRI-rf-omarchy-workstation`
-- **Rama del spec:** `specs/282-zero-skel-user-provisioning` (verificada en `origin` en `e5cd9f5`)
+- **Rama del spec:** `specs/282-zero-skel-user-provisioning`
 
 ## Qué se hizo
-- Se leyó el spec `#282`, los 4 sub-issues (`#284`, `#286`, `#288`, `#289`) y `AGENTS.md` de `PJ-NIRI-rf-omarchy-workstation`.
-- Se verificó la rama `origin/specs/282-zero-skel-user-provisioning` en `/z-home-repos/.bare/PJ-NIRI-rf-omarchy-workstation.git`.
-- Se escribió `plan.md` con el orden DAG (`#284` -> `#286` -> `#288` -> `#289`) y todos los criterios de aceptación.
+- Se verificó `plan.md` ya publicado (`fb7ed7b`) y la rama remota `origin/specs/282-zero-skel-user-provisioning` (`e5cd9f5`).
+- Se limpió el worktree/rama vacío previo de `issue/284-shared-user-provisioning-helper` (0 commits) para que WK arranque limpio.
+- Se renovó `status.json` a `en-curso wk` con latido y lease.
+- Se envía el prompt del spec `#282` a `wk-pj-niri-rf-omarchy-w-6505-282`.
 
 ## Qué falta
-- Ejecución de WK (`/implement-spec` de `#284`, `#286`, `#288`, `#289`, sub-PRs mergeados en `specs/282-zero-skel-user-provisioning`, apertura del PR final a `master` y escritura de `wk.md`).
-- Revisión de RV sobre el PR final (`rv.md` + comentario `APRUEBO <sha>` o `BLOQUEO`).
-- Evaluación de Merge Danger y merge / cierre por PM.
+- Esperar a que WK complete los 4 sub-issues (`#284`, `#286`, `#288`, `#289`) en orden DAG sobre `specs/282-zero-skel-user-provisioning`, abra el PR final hacia `master` y escriba `wk.md`.
+- Lanzar a RV sobre el PR final (`rv.md` + `APRUEBO <sha>` o `BLOQUEO`).
+- Evaluar Merge Danger y mergear/cerrar según Merge Gate.
 
 ## Siguiente paso
-- Commitear y pushear `plan.md`, `HANDOFF.md` y `status.json`, actualizar estado a `en-curso wk` y despachar el prompt al WK (`wk-pj-niri-rf-omarchy-w-6505-282`).
+- Enviar prompt a `wk-pj-niri-rf-omarchy-w-6505-282`, esperar con `herdr agent wait` y validar `wk.md`.

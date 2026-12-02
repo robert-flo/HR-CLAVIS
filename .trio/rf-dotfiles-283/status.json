@@ -1,10 +1,12 @@
 {
   "ticket": "rf-dotfiles-283",
   "estado": "en-curso",
-  "paso": "wk",
+  "paso": "rv",
   "error": "",
-  "timestamp": "2026-12-02T03:48:06-06:00",
+  "timestamp": "2026-12-02T03:54:19-06:00",
   "session": "283-rf-dotfiles-soporte-bash_profile-sin-etc-ske",
-  "heartbeat_at": "2026-12-02T03:48:06-06:00",
-  "lease_expires_at": "2026-12-02T04:03:06-06:00"
+  "heartbeat_at": "2026-12-02T03:54:19-06:00",
+  "lease_expires_at": "2026-12-02T04:09:19-06:00",
+  "pr": "https://github.com/robert-flo/rf-dotfiles/pull/196",
+  "head": "73b587090e3289fb9fdd838606c948b38b632a52"
 }

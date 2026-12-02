@@ -1,0 +1,13 @@
+{
+  "ticket": "PJ-NIRI-rf-omarchy-workstation-275",
+  "estado": "hecho",
+  "paso": "cierre",
+  "error": "",
+  "timestamp": "2026-12-01T18:37:14-06:00",
+  "heartbeat_at": "2026-12-01T18:36:23-06:00",
+  "lease_expires_at": "2026-12-01T18:51:23-06:00",
+  "pr": "https://github.com/robert-flo/PJ-NIRI-rf-omarchy-workstation/pull/189",
+  "head": "c5b3eb78bbfe50bfe13feb539ecf2d11b70d0489",
+  "merge_sha": "758796c2804f17be1e37e8ce3f058563a8bd906c",
+  "merge_danger": "two-way / Low"
+}

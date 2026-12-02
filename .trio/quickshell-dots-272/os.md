@@ -9,11 +9,11 @@
 
 ## Resumen de cambios
 - Verificado en GitHub que `robert-flo/quickshell-dots` tiene `personal` como rama por defecto, `upstream` creada y `hasIssuesEnabled: true`.
-- Agregado `.github/workflows/sync-personal-fork.yml` (thin caller ADR 0024 -> `robert-flo/fleet/.github/workflows/sync-personal-fork.yml@main`, `upstream_repo: alexsh-coder/quickshell-dots`, `upstream_branch: main`, `secrets.FORK_SYNC_PAT`).
+- Agregado `.github/workflows/sync-personal-fork.yml` (thin caller ADR 0024 -> `el workflow reutilizable sync-personal-fork.yml (ADR 0024)`, `upstream_repo: alexsh-coder/quickshell-dots`, `upstream_branch: main`, `secrets.FORK_SYNC_PAT`).
 
 ## Evidencia de pruebas reales
 1. **Validación YAML local:**
-   `python3 -c "import yaml; ..."` sobre `.github/workflows/sync-personal-fork.yml` → `YAML_OK` (contrato validado contra `robert-flo/fleet/.github/workflows/sync-personal-fork.yml@main`).
+   `python3 -c "import yaml; ..."` sobre `.github/workflows/sync-personal-fork.yml` → `YAML_OK` (contrato validado contra `el workflow reutilizable sync-personal-fork.yml (ADR 0024)`).
 2. **Code review (dos ejes en paralelo):**
    - Standards: 0 hallazgos (`Roberto Flores <25asab015@ujmd.edu.sv>`, sin trailers de agente, patrón ADR 0024).
    - Spec: 0 hallazgos (todos los requisitos de `#272` cubiertos, sin scope creep).

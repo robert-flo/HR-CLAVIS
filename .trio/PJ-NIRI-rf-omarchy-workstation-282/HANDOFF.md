@@ -5,12 +5,12 @@
 - **Rama del spec:** `specs/282-zero-skel-user-provisioning`
 
 ## Qué se hizo
-- `plan.md` publicado (`fb7ed7b`) y WK despachado sobre el spec `#282`.
-- WK está activo (`working`): ya abrió el sub-PR `#194` para `#284` (`issue/284-shared-user-provisioning-helper`) y está cerrando pruebas/revisión antes de pasar a `#286`, `#288` y `#289`.
+- WK completó y mergeó `#284` (PR `#194`) y `#286` (PR `#196`) en `specs/282-zero-skel-user-provisioning`.
+- WK está trabajando activamente en `#288` (`issue/288-regen-user-targets`), ejecutando pruebas.
 - Se renovó latido y lease de `status.json` (`en-curso wk`).
 
 ## Qué falta
-- Esperar a que WK complete los 4 sub-issues (`#284`, `#286`, `#288`, `#289`) en `specs/282-zero-skel-user-provisioning`, abra el PR final hacia `master` y escriba `wk.md`.
+- Que WK termine `#288` y `#289`, abra el PR final de `specs/282-zero-skel-user-provisioning` hacia `master` y escriba `wk.md`.
 - Lanzar a RV sobre el PR final (`rv.md` + `APRUEBO <sha>` o `BLOQUEO`).
 - Evaluar Merge Danger y mergear/cerrar según Merge Gate.
 

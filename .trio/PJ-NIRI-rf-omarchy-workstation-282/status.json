@@ -1,10 +1,12 @@
 {
   "ticket": "PJ-NIRI-rf-omarchy-workstation-282",
   "estado": "en-curso",
-  "paso": "wk",
+  "paso": "rv",
   "error": "",
-  "timestamp": "2026-12-02T04:20:04-06:00",
+  "timestamp": "2026-12-02T04:23:31-06:00",
   "session": "282-pj-niri-rf-omarchy-workstation-provision-de",
-  "heartbeat_at": "2026-12-02T04:20:04-06:00",
-  "lease_expires_at": "2026-12-02T04:35:04-06:00"
+  "heartbeat_at": "2026-12-02T04:23:31-06:00",
+  "lease_expires_at": "2026-12-02T04:38:31-06:00",
+  "pr": "https://github.com/robert-flo/PJ-NIRI-rf-omarchy-workstation/pull/200",
+  "head": "a4e8490e0ed965ff655a25b29366f078f5559671"
 }

@@ -1,0 +1,13 @@
+{
+  "ticket": "pj-template-151",
+  "estado": "hecho",
+  "paso": "cierre",
+  "error": "",
+  "timestamp": "2026-12-05T16:27:41-06:00",
+  "heartbeat_at": "2026-12-05T16:27:22-06:00",
+  "lease_expires_at": "2026-12-05T16:42:22-06:00",
+  "pr": "https://github.com/robert-flo/pj-template/pull/152",
+  "head": "69900890334c2c3d390cfedf43b881ee92d4efd8",
+  "merge_sha": "55c80692f6e8c868c5da15b676229043b3c741af",
+  "merge_danger": "two-way / Low"
+}

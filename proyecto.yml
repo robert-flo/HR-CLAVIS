@@ -3,7 +3,7 @@
 proyecto: "HR-CLAVIS"           # nombre del trío: PM-<proyecto>, WK-<proyecto>, RV-<proyecto>
 area: "home repo del ecosistema PJ-CLAVIS — punto único de entrada del trío a todos sus repos"
 rama_base: "master"             # rama de los PR finales
-template_ref: "147f985580b41db6c6c17390a397e97252cf4837"   # SHA de robert-flo/pj-template; lo sube el PR de sync
+template_ref: "55c80692f6e8c868c5da15b676229043b3c741af"   # SHA de robert-flo/pj-template; lo sube el PR de sync
 # Repos hijos. La carpeta local se deriva del nombre del repo y queda ignorada en .gitignore. Se llenan en el onboarding del PM.
 repos:
   - repo: "robert-flo/PJ-NIRI-rf-omarchy-workstation"
